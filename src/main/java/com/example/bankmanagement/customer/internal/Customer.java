@@ -23,7 +23,7 @@ class Customer {
 
     @NotBlank
     @Column(unique = true)
-    private String customerNumber ;
+    private String customerNumber;
 
     @NotBlank
     private String firstName ;

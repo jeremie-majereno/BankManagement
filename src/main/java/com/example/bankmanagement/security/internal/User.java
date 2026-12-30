@@ -11,6 +11,8 @@ import java.time.LocalDateTime;
 import java.util.Collection;
 import java.util.List;
 
+import static org.aspectj.weaver.tools.cache.SimpleCacheFactory.enabled;
+
 @Entity
 @Table(name = "usersSecurity")
 @Getter
@@ -43,18 +45,18 @@ class User  {
     @Column(nullable = false)
     private LocalDateTime createTime;
 
+    @Column(nullable = false)
+    private boolean enabled = false;
+
     public User() {
     }
 
 
-    public User(String username, String password, Role role) {
+    public User(String username, Role role) {
         if (username == null || username.trim().isEmpty()) {
             throw new IllegalArgumentException("the username is empty");
         }
 
-        if (password == null || password.trim().isEmpty()) {
-            throw new IllegalArgumentException("the password is empty");
-        }
 
         if (role == null){
             throw new IllegalArgumentException("Role is required");
@@ -62,9 +64,21 @@ class User  {
 
 
         this.username = username;
-        this.password = password;
         this.role = role ;
         this.createTime = LocalDateTime.now();
+    }
+
+    public void activate (String password){
+        if (password == null || password.isBlank()) {
+            throw new IllegalArgumentException("Password hash is required");
+        }
+
+        if (enabled) {
+            throw new IllegalStateException("User is already activated");
+        }
+
+        this.password = password;
+        this.enabled = true;
     }
 
 

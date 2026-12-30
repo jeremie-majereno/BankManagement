@@ -1,6 +1,8 @@
 package com.example.bankmanagement.security.internal;
 
 
+import com.example.bankmanagement.customer.api.dto.CreateCustomerRequest;
+import com.example.bankmanagement.security.api.UserRegistractration;
 import com.example.bankmanagement.security.api.dto.LoginRequest;
 import com.example.bankmanagement.security.api.dto.LoginResponse;
 import com.example.bankmanagement.security.api.dto.RegisterRequest;
@@ -15,7 +17,7 @@ import org.springframework.stereotype.Service;
 
 @Service
 @RequiredArgsConstructor
-class AuthService {
+class AuthService  implements UserRegistractration {
 
     private final AuthenticationManager manager;
     private  final JwtService service;
@@ -28,8 +30,6 @@ class AuthService {
                    );
 
         String token = service.generetedToken(authentication);
-
-
         UserDetails userDetails = (UserDetails) authentication.getPrincipal();
         String refresh = service.generatedRefreshToken(userDetails);
         return new LoginResponse(token, refresh);
@@ -40,6 +40,8 @@ class AuthService {
         if(repository.existsByUsername(request.email())){
             throw new IllegalArgumentException("Email already exists");
         }
+
+
 
         String encodePassword = passwordEncoder.encode(request.password());
 
@@ -53,5 +55,9 @@ class AuthService {
     }
 
 
+    @Override
+    public CreateCustomerRequest request() {
 
+        return new CreateCustomerRequest();
+    }
 }
