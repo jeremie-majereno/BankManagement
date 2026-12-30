@@ -47,7 +47,7 @@ class User  {
     }
 
 
-    public User(String username, String password) {
+    public User(String username, String password, Role role) {
         if (username == null || username.trim().isEmpty()) {
             throw new IllegalArgumentException("the username is empty");
         }
@@ -56,10 +56,14 @@ class User  {
             throw new IllegalArgumentException("the password is empty");
         }
 
+        if (role == null){
+            throw new IllegalArgumentException("Role is required");
+        }
+
 
         this.username = username;
         this.password = password;
-        this.role = Role.CUSTOMER;
+        this.role = role ;
         this.createTime = LocalDateTime.now();
     }
 

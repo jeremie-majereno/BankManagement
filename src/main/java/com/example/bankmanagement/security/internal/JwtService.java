@@ -78,7 +78,7 @@ class JwtService {
         return generateToken(user.getUsername(),
                 user.getUser().getId().toString(),
                 user.getUser().getRole().toString(),
-                "ACCES",
+                "ACCESS",
                 accessTokenExpiration
         )
         ;

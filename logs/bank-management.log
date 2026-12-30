@@ -94,3 +94,274 @@
 2026-12-24 03:23:40 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
 2026-12-24 03:23:40 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
 2026-12-24 03:23:40 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-30 10:05:23 [main] INFO  c.e.b.BankManagementApplication - Starting BankManagementApplication using Java 25.0.2 with PID 58257 (/Users/mac/programation_person/java_Nathan/java_console/BankManagement/target/classes started by mac in /Users/mac/programation_person/java_Nathan/java_console/BankManagement)
+2026-12-30 10:05:23 [main] DEBUG c.e.b.BankManagementApplication - Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-30 10:05:23 [main] INFO  c.e.b.BankManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-30 10:05:25 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-30 10:05:25 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 226 ms. Found 4 JPA repository interfaces.
+2026-12-30 10:05:26 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-30 10:05:26 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-30 10:05:26 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-30 10:05:27 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3102 ms
+2026-12-30 10:05:27 [main] INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-30 10:05:27 [main] INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-30 10:05:28 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-30 10:05:28 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-30 10:05:29 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3ea2f72e
+2026-12-30 10:05:29 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-30 10:05:29 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/bank_management]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.3
+	Default catalog/schema: bank_management/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-30 10:05:31 [main] INFO  org.hibernate.orm.core - HHH000182: No default (no-argument) constructor for class [com.example.bankmanagement.customer.internal.Customer] (class must be instantiated by Interceptor)
+2026-12-30 10:05:31 [main] INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-30 10:05:32 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-30 10:05:32 [main] INFO  o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-30 10:05:32 [main] DEBUG c.e.b.s.i.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2026-12-30 10:05:32 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-12-30 10:05:32 [main] WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-30 10:05:33 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 12 mappings in 'requestMappingHandlerMapping'
+2026-12-30 10:05:33 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-12-30 10:05:33 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-12-30 10:05:33 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-12-30 10:05:33 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-30 10:05:33 [main] INFO  o.s.s.config.TaskSchedulerRouter - No TaskScheduler/ScheduledExecutorService bean found for scheduled processing
+2026-12-30 10:05:33 [main] INFO  c.e.b.BankManagementApplication - Started BankManagementApplication in 12.292 seconds (process running for 13.55)
+2026-12-30 10:08:38 [http-nio-8080-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-30 10:08:38 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-12-30 10:08:38 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2026-12-30 10:08:38 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2026-12-30 10:08:38 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected DefaultRequestToViewNameTranslator
+2026-12-30 10:08:38 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected SessionFlashMapManager
+2026-12-30 10:08:38 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-12-30 10:08:38 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 8 ms
+2026-12-30 10:08:38 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/auth/login", parameters={}
+2026-12-30 10:08:38 [http-nio-8080-exec-2] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.bankmanagement.security.internal.AuthController#login(LoginRequest)
+2026-12-30 10:08:38 [http-nio-8080-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [LoginRequest[email=client@gmail.com, password=mypassword123]]
+2026-12-30 10:08:39 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.create_time,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        users_security u1_0 
+    where
+        u1_0.username=?
+2026-12-30 10:08:39 [http-nio-8080-exec-2] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [client@gmail.com]
+2026-12-30 10:08:39 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Failed to complete request: org.springframework.security.authentication.BadCredentialsException: Bad credentials
+2026-12-30 10:10:29 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-30 10:10:29 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-30 10:10:29 [SpringApplicationShutdownHook] DEBUG org.hibernate.SQL - 
+    select
+        djep1_0.id,
+        djep1_0.completion_attempts,
+        djep1_0.completion_date,
+        djep1_0.event_type,
+        djep1_0.last_resubmission_date,
+        djep1_0.listener_id,
+        djep1_0.publication_date,
+        djep1_0.serialized_event,
+        djep1_0.status 
+    from
+        event_publication djep1_0 
+    where
+        djep1_0.completion_date is null 
+    order by
+        djep1_0.publication_date
+2026-12-30 10:10:29 [SpringApplicationShutdownHook] INFO  o.s.m.e.c.DefaultEventPublicationRegistry - No publications outstanding!
+2026-12-30 10:10:29 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-30 10:10:29 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-30 10:10:29 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-30 10:13:40 [main] INFO  c.e.b.BankManagementApplication - Starting BankManagementApplication using Java 25.0.2 with PID 58486 (/Users/mac/programation_person/java_Nathan/java_console/BankManagement/target/classes started by mac in /Users/mac/programation_person/java_Nathan/java_console/BankManagement)
+2026-12-30 10:13:40 [main] DEBUG c.e.b.BankManagementApplication - Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-30 10:13:40 [main] INFO  c.e.b.BankManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-30 10:13:41 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-30 10:13:41 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 96 ms. Found 4 JPA repository interfaces.
+2026-12-30 10:13:42 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-30 10:13:42 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-30 10:13:42 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-30 10:13:42 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2445 ms
+2026-12-30 10:13:42 [main] INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-30 10:13:43 [main] INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-30 10:13:43 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-30 10:13:43 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-30 10:13:44 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5dd23809
+2026-12-30 10:13:44 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-30 10:13:44 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/bank_management]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.3
+	Default catalog/schema: bank_management/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-30 10:13:45 [main] INFO  org.hibernate.orm.core - HHH000182: No default (no-argument) constructor for class [com.example.bankmanagement.customer.internal.Customer] (class must be instantiated by Interceptor)
+2026-12-30 10:13:45 [main] INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-30 10:13:46 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-30 10:13:46 [main] INFO  o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-30 10:13:46 [main] DEBUG c.e.b.s.i.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2026-12-30 10:13:46 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-12-30 10:13:46 [main] WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-30 10:13:47 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 12 mappings in 'requestMappingHandlerMapping'
+2026-12-30 10:13:47 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-12-30 10:13:47 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-12-30 10:13:47 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-12-30 10:13:48 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-30 10:13:48 [main] INFO  o.s.s.config.TaskSchedulerRouter - No TaskScheduler/ScheduledExecutorService bean found for scheduled processing
+2026-12-30 10:13:48 [main] INFO  c.e.b.BankManagementApplication - Started BankManagementApplication in 8.959 seconds (process running for 9.776)
+2026-12-30 10:13:59 [http-nio-8080-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-30 10:13:59 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-12-30 10:13:59 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2026-12-30 10:13:59 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2026-12-30 10:13:59 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected DefaultRequestToViewNameTranslator
+2026-12-30 10:13:59 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Detected SessionFlashMapManager
+2026-12-30 10:13:59 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-12-30 10:13:59 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 5 ms
+2026-12-30 10:13:59 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/auth/login", parameters={}
+2026-12-30 10:13:59 [http-nio-8080-exec-2] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.bankmanagement.security.internal.AuthController#login(LoginRequest)
+2026-12-30 10:13:59 [http-nio-8080-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [LoginRequest[email=client@gmail.com, password=mypassword123]]
+2026-12-30 10:14:00 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.create_time,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        users_security u1_0 
+    where
+        u1_0.username=?
+2026-12-30 10:14:00 [http-nio-8080-exec-2] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [client@gmail.com]
+2026-12-30 10:14:00 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Failed to complete request: org.springframework.security.authentication.BadCredentialsException: Bad credentials
+2026-12-30 10:54:02 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-30 10:54:02 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-30 10:54:02 [SpringApplicationShutdownHook] DEBUG org.hibernate.SQL - 
+    select
+        djep1_0.id,
+        djep1_0.completion_attempts,
+        djep1_0.completion_date,
+        djep1_0.event_type,
+        djep1_0.last_resubmission_date,
+        djep1_0.listener_id,
+        djep1_0.publication_date,
+        djep1_0.serialized_event,
+        djep1_0.status 
+    from
+        event_publication djep1_0 
+    where
+        djep1_0.completion_date is null 
+    order by
+        djep1_0.publication_date
+2026-12-30 10:54:02 [SpringApplicationShutdownHook] INFO  o.s.m.e.c.DefaultEventPublicationRegistry - No publications outstanding!
+2026-12-30 10:54:02 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-30 10:54:03 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-30 10:54:03 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-30 10:54:09 [main] INFO  c.e.b.BankManagementApplication - Starting BankManagementApplication using Java 25.0.2 with PID 60196 (/Users/mac/programation_person/java_Nathan/java_console/BankManagement/target/classes started by mac in /Users/mac/programation_person/java_Nathan/java_console/BankManagement)
+2026-12-30 10:54:09 [main] DEBUG c.e.b.BankManagementApplication - Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-30 10:54:09 [main] INFO  c.e.b.BankManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-30 10:54:10 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-30 10:54:10 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 94 ms. Found 4 JPA repository interfaces.
+2026-12-30 10:54:11 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-30 10:54:11 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-30 10:54:11 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-30 10:54:11 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2424 ms
+2026-12-30 10:54:11 [main] INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-30 10:54:11 [main] INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-30 10:54:12 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-30 10:54:12 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-30 10:54:13 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5dd23809
+2026-12-30 10:54:13 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-30 10:54:13 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/bank_management]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.3
+	Default catalog/schema: bank_management/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-30 10:54:14 [main] INFO  org.hibernate.orm.core - HHH000182: No default (no-argument) constructor for class [com.example.bankmanagement.customer.internal.Customer] (class must be instantiated by Interceptor)
+2026-12-30 10:54:15 [main] INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-30 10:54:15 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-30 10:54:15 [main] INFO  o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-30 10:54:15 [main] DEBUG c.e.b.s.i.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2026-12-30 10:54:15 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-12-30 10:54:15 [main] WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-30 10:54:16 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 13 mappings in 'requestMappingHandlerMapping'
+2026-12-30 10:54:16 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-12-30 10:54:16 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-12-30 10:54:16 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-12-30 10:54:16 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-30 10:54:16 [main] INFO  o.s.s.config.TaskSchedulerRouter - No TaskScheduler/ScheduledExecutorService bean found for scheduled processing
+2026-12-30 10:54:16 [main] INFO  c.e.b.BankManagementApplication - Started BankManagementApplication in 8.802 seconds (process running for 9.484)
+2026-12-30 10:54:49 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-30 10:54:49 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-12-30 10:54:49 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2026-12-30 10:54:49 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2026-12-30 10:54:49 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected DefaultRequestToViewNameTranslator
+2026-12-30 10:54:49 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected SessionFlashMapManager
+2026-12-30 10:54:49 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-12-30 10:54:49 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 13 ms
+2026-12-30 10:54:49 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/auth/register", parameters={}
+2026-12-30 10:54:49 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.bankmanagement.security.internal.AuthController#register(RegisterRequest)
+2026-12-30 10:54:50 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [RegisterRequest[email=client@gmail.com, password=mypassword123]]
+2026-12-30 10:54:50 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id 
+    from
+        users_security u1_0 
+    where
+        u1_0.username=? 
+    fetch
+        first ? rows only
+2026-12-30 10:54:50 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [client@gmail.com]
+2026-12-30 10:54:50 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:INTEGER) <- [1]
+2026-12-30 10:54:51 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        users_security
+        (create_time, password, role, username) 
+    values
+        (?, ?, ?, ?)
+2026-12-30 10:54:51 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:TIMESTAMP) <- [2026-12-30T10:54:51.040108]
+2026-12-30 10:54:51 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (2:VARCHAR) <- [$2a$10$kPNi3bgFEBEjPk5d1qfVCed8K063Bkp6uMxRaps/urn4bC0Cc76tO]
+2026-12-30 10:54:51 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [CUSTOMER]
+2026-12-30 10:54:51 [http-nio-8080-exec-1] TRACE org.hibernate.orm.jdbc.bind - binding parameter (4:VARCHAR) <- [client@gmail.com]
+2026-12-30 10:54:51 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-12-30 10:54:51 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Nothing to write: null body
+2026-12-30 10:54:51 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 201 CREATED
+2026-12-30 10:55:06 [http-nio-8080-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/auth/login", parameters={}
+2026-12-30 10:55:06 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.bankmanagement.security.internal.AuthController#login(LoginRequest)
+2026-12-30 10:55:06 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [LoginRequest[email=client@gmail.com, password=mypassword123]]
+2026-12-30 10:55:06 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.create_time,
+        u1_0.password,
+        u1_0.role,
+        u1_0.username 
+    from
+        users_security u1_0 
+    where
+        u1_0.username=?
+2026-12-30 10:55:06 [http-nio-8080-exec-4] TRACE org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [client@gmail.com]
+2026-12-30 10:55:06 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-12-30 10:55:06 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [LoginResponse[accessToken=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJjbGllbnRAZ21haWwuY29tIiwidG9rZW5UeXBlIjoiQ (truncated)...]
+2026-12-30 10:55:06 [http-nio-8080-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
